@@ -53,6 +53,8 @@
 
 * 💰 **[Memecoin-trader-skill](https://github.com/HoratiuCode/memecoin-trader-skill)**: An experimental AI skill for analyzing crypto markets across Solana, Base, and Ethereum.
 
+* 💸 **[tradecursor](https://github.com/HoratiuCode/tradecursor)**: Open-source AI trading IDE: live Solana charts + AI agents panel
+
 ## My Workspace
 
 My digital forge is powered by a suite of cutting-edge tools, meticulously chosen to amplify productivity and innovation:
